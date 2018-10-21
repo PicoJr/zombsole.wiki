@@ -1,11 +1,35 @@
 # Game Types
-* **Extermination**: you must kill all zombies, and at least 1 player must survive.
-* **Evacuation**: all players start far away from each other, and must get together
+## Extermination
+You must kill all zombies, and at least 1 player must survive.
+> tip: use `-z` option to set number of zombies (not `-n` otherwise zombies will keep spawning forever)
+
+```
+python play.py extermination troll,sniper -z 300 -m fort
+```
+
+## Evacuation
+all players start far away from each other, and must get together
   to be evacuated at any place by an helicopter. At least half of the team must
   survive.
-* **Safe House**: all players must travel and get inside a single safe house. At 
+
+```
+python play.py evacuation troll,sniper -n 50 -m village_for_evacuation
+```
+
+## Safe House
+all players must travel and get inside a single safe house. At 
   least 1 player must reach it, but to win, all the living players must be 
   inside.
-* **Survival**: at least 1 player must remain after 200 turns.
+
+```
+python play.py safehouse troll,sniper -n 100 -m city_for_safehouse
+```
 
 Note: `Safe House` mode require map to have `o` tiles, see [Creating Maps Page](https://github.com/PicoJr/zombsole/wiki/Creating-Maps)
+
+## Survival
+at least 1 player must remain after 200 turns.
+
+```
+python play.py survival troll,sniper -n 300 -m fort
+```
