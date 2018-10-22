@@ -27,9 +27,10 @@ python play.py safehouse troll,sniper -n 100 -m city_for_safehouse
 
 Note: `Safe House` mode require map to have `o` tiles, see [Creating Maps Page](https://github.com/PicoJr/zombsole/wiki/Creating-Maps)
 
-## Survival
-at least 1 player must remain after 200 turns.
+## Delivery (Experimental)
+
+All objective points must be reached at least once (pizza delivery).
 
 ```
-python play.py survival troll,sniper -n 300 -m fort
+python play.py delivery john,john,john -n 40 -m city_for_delivery
 ```
