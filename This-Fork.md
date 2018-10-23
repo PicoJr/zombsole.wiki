@@ -1,5 +1,5 @@
 ## Game Rules
-* **Survival**: at least 1 player must remain after 200 turns. (see `rules/survival.py`)
+* **Delivery**: players must deliver pizza to several locations.
 
 ## Pathfinding
 
