@@ -12,3 +12,8 @@ See `players/john.py` for an example of usage.
 ## Players/AI
 
 * **John** cooperative AI with A* pathfinding
+
+## Maps
+
+* **city_for_delivery** deliver pizza during zombie rise
+* **arena** simple map
